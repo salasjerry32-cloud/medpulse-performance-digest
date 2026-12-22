@@ -1,0 +1,5 @@
+lead_id,registrant_id,campaign_id,org_tier,assigned_sdr,days_to_first_touch,status
+LEAD-101,REG-001,MP-2027-Q1-PA,Tier 1,Alex,0.5,Contacted
+LEAD-102,REG-002,MP-2027-Q1-PA,Tier 1,Jordan,3.5,Untouched
+LEAD-104,REG-004,MP-2027-Q1-PA,Tier 1,Jordan,3.5,Untouched
+LEAD-106,REG-006,MP-2027-Q1-PA,Tier 1,Alex,1.0,Meeting Booked
