@@ -1,0 +1,7 @@
+registrant_id,campaign_id,source,org_tier,attended,watch_minutes
+REG-001,MP-2027-Q1-PA,email,Tier 1 (Hospital),Yes,28
+REG-002,MP-2027-Q1-PA,linkedin,Tier 1 (Hospital),Yes,30
+REG-003,MP-2027-Q1-PA,email,Tier 2 (Clinic),No,0
+REG-004,MP-2027-Q1-PA,,Tier 1 (Hospital),Yes,22
+REG-005,MP-2027-Q1-PA,linkedin,Tier 2 (Clinic),No,0
+REG-006,MP-2027-Q1-PA,email,Tier 1 (Hospital),Yes,25
